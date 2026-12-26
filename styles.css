@@ -27,8 +27,8 @@ header {
 
 
 #profile-photo {
-    width: 200px;
-    height: 200px;
+    width: 250px;
+    height: 250px;
     border-radius: 0;
     border: 3px solid #2c3e50;
 }
@@ -71,7 +71,7 @@ margin: 30px auto;
 
 /* Sections */
 section {
-background-color: #2B5DCA;
+background-color: #2D4EBA;
 padding: 15px 20px;
 margin-bottom: 20px;
 border-radius: 8px;
@@ -80,7 +80,7 @@ border-left: 4px solid #3498db;
 
 /* Section headings */
 .highlighted {
-color: #2B5DCA;
+color: #353747;
 border-bottom: 10px;
 padding-bottom: 10px 20px;
 }
@@ -100,7 +100,7 @@ table, td, th {
 
 /* Footer */
 footer {
-background-color: #2B5DCA;
+background-color: #353747;
 color: #A6A09B;
 text-align: center;
 padding: 10px 20px;
